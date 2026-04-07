@@ -1,0 +1,10 @@
+Client (Browser)
+       │
+       ▼
+Frontend (UI Layer - React)
+       │
+       ▼
+Backend (Server - Node.js + Express)
+       │
+       ▼
+Database (MongoDB - conceptual)
